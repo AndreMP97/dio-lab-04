@@ -1,8 +1,8 @@
-# Projeto Azure Speech Studio e Language Studio
+# Projeto Azure AI Search
 
 ## Objetivo
 
-Este projeto tem como objetivo a análise de voz e texto utilizando o [Speech Studio](https://speech.microsoft.com) e o [Language Studio](https://language.cognitive.azure.com).
+Este projeto tem como objetivo a análise de dados para permitir uma pesquisa detalhada sobre os mesmos.
 
 ## Projeto
 
