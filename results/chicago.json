@@ -1,0 +1,143 @@
+{
+  "@odata.context": "https://labai-search.search.windows.net/indexes('search-1759069941463')/$metadata#docs(*)",
+  "@odata.count": 9,
+  "@search.answers": [
+    {
+      "key": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTguZG9jeA",
+      "text": "Review: Today I was truly disappointed with how long I had to wait for the pastries I ordered ahead of time. When I got my box, some of the pastries seemed stale. Terrible experience. Date: October 23, 2018 Location: Chicago, Illinois.",
+      "highlights": "Review: Today I was truly disappointed with how long I had to wait for the pastries I ordered ahead of time. When I got my box, some of the pastries seemed stale. Terrible experience. Date: October 23, 2018<em> Location: Chicago, Illinois.</em>",
+      "score": 0.9919999837875366
+    },
+    {
+      "key": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTUuZG9jeA",
+      "text": "Review: I often make Fourth Coffee my meeting spot for my client meetings weekday mornings. I own a small business and the folks who work at Fourth Coffee are always very friendly. It leaves a good impression on my clients. Some of m... There are delicious baked goods offered as well. Date: October 21, 2018 Location: Chicago, Illinois   image1.png.",
+      "highlights": "Review: I often make Fourth Coffee my meeting spot for my client meetings weekday mornings. I own a small business and the folks who work at Fourth Coffee are always very friendly. It leaves a good impression on my clients. Some of m... There are delicious baked goods offered as well. Date: October 21, 2018<em> Location: Chicago, Illinois </em>  image1.png.",
+      "score": 0.9890000224113464
+    },
+    {
+      "key": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTQuZG9jeA",
+      "text": "Review: The coffee tastings every Wednesday afternoon are so fun. Each month there is a new drink theme. Fourth Coffee brings in rising artis... I like to head over there mid-afternoon on weekdays when it’s not too busy and get a slice of pie or their seasonal baked goods. Date: August 13, 2018 Location: Chicago, Illinois    image1.png  image2.png.",
+      "highlights": "Review: The coffee tastings every Wednesday afternoon are so fun. Each month there is a new drink theme. Fourth Coffee brings in rising artis... I like to head over there mid-afternoon on weekdays when it’s not too busy and get a slice of pie or their seasonal baked goods. Date: August 13, 2018<em> Location: Chicago, Illinois </em>   image1.png  image2.png.",
+      "score": 0.9890000224113464
+    }
+  ],
+  "value": [
+    {
+      "@search.score": 6.7136655,
+      "@search.rerankerScore": 2.16066312789917,
+      "@search.captions": [
+        {
+          "text": "Review: The coffee tastings every Wednesday afternoon are so fun. Each month there is a new drink theme. You do need to book a spot in advance to attend. It is very worth it. I also love their local music. Fourth Coffee brings in rising artists every weekend. I like to head over there mid-afternoon on weekdays when it’s not too busy and get a.",
+          "highlights": ""
+        }
+      ],
+      "content": "\n\nReview: The coffee tastings every Wednesday afternoon are so fun. Each month there is a new drink theme. You do need to book a spot in advance to attend. It is very worth it! I also love their local music. Fourth Coffee brings in rising artists every weekend. I like to head over there mid-afternoon on weekdays when it’s not too busy and get a slice of pie or their seasonal baked goods.  \nDate: August 13, 2018\nLocation: Chicago, Illinois  \n\nimage1.png\n\nimage2.png\n\n",
+      "title": "review-4.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTQuZG9jeA"
+    },
+    {
+      "@search.score": 8.482336,
+      "@search.rerankerScore": 2.110328435897827,
+      "@search.captions": [
+        {
+          "text": "Review: Today I was truly disappointed with how long I had to wait for the pastries I ordered ahead of time. When I got my box, some of the pastries seemed stale. Terrible experience. Date: October 23, 2018 Location: Chicago, Illinois.",
+          "highlights": "Review: Today I was truly disappointed with how long I had to wait for the pastries I ordered ahead of time. When I got my box, some of the pastries seemed stale. Terrible experience. Date: October 23, 2018<em> Location: Chicago, Illinois.</em>"
+        }
+      ],
+      "content": "Review: Today I was truly disappointed with how long I had to wait for the pastries I ordered ahead of time. When I got my box, some of the pastries seemed stale. Terrible experience!  \nDate: October 23, 2018\nLocation: Chicago, Illinois \n\n",
+      "title": "review-8.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTguZG9jeA"
+    },
+    {
+      "@search.score": 6.9875546,
+      "@search.rerankerScore": 2.0724003314971924,
+      "@search.captions": [
+        {
+          "text": "Review: I often make Fourth Coffee my meeting spot for my client meetings weekday mornings. I own a small business and the folks who work at Fourth Coffee are always very friendly. It leaves a good impression on my clients. There are also plenty of drink selections, good wi-fi, and seating. Some of my favorite coffees are the lavender honey latte.",
+          "highlights": ""
+        }
+      ],
+      "content": "\nReview: I often make Fourth Coffee my meeting spot for my client meetings weekday mornings. I own a small business and the folks who work at Fourth Coffee are always very friendly. It leaves a good impression on my clients. There are also plenty of drink selections, good wi-fi, and seating. Some of my favorite coffees are the lavender honey latte and, in the winter, the apple-chai latte. There are delicious baked goods offered as well. \nDate: October 21, 2018\nLocation: Chicago, Illinois \n\nimage1.png\n\n",
+      "title": "review-5.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTUuZG9jeA"
+    },
+    {
+      "@search.score": 1.6345651,
+      "@search.rerankerScore": 1.0819249153137207,
+      "@search.captions": [
+        {
+          "text": "Review: Fourth Coffee has super options for food on the go. There is a big variety of boxed lunches that can be ordered in bulk as conference meals or purchased individually. My Mondays are always busy, and I like being able to get my meals to-go with them. I usually call ahead instead of trying to order online. The only issue is they run out of.",
+          "highlights": "Review:<em> Fourth Coffee has super options for food on the go.</em> There is a big variety of boxed lunches that can be ordered in bulk as conference meals or purchased individually. My Mondays are always busy, and I like being able to get my meals to-go with them. I usually call ahead instead of trying to order online. The only issue is they run out of."
+        }
+      ],
+      "content": "\n\n\nReview: Fourth Coffee has super options for food on the go. There is a big variety of boxed lunches that can be ordered in bulk as conference meals or purchased individually. My Mondays are always busy, and I like being able to get my meals to-go with them. I usually call ahead instead of trying to order online. The only issue is they run out of the most popular menu items quickly, so be sure to call ahead! \nDate: October 8, 2018  \nLocation: Seattle, Washington\nimage1.png\n\nimage2.png\n\n",
+      "title": "review-3.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTMuZG9jeA"
+    },
+    {
+      "@search.score": 1.4198439,
+      "@search.rerankerScore": 1.0620746612548828,
+      "@search.captions": [
+        {
+          "text": "Review: What I really like about this location is that there are also art classes offered for children. My family loves to come to Fourth Coffee on weekends for the live music and paint events. Some of the best events my kids have been to are at Fourth Coffee on a rainy Saturday. Hopefully they will bring back the Melodies & Collage Memories.",
+          "highlights": "Review: What I really like about this<em> location </em>is that<em> there are also art classes offered for children.</em> My family loves to come to Fourth Coffee on weekends for the live music and paint events. Some of the best events my kids have been to are at Fourth Coffee on a rainy Saturday. Hopefully they will bring back the Melodies & Collage Memories."
+        }
+      ],
+      "content": "\nReview: What I really like about this location is that there are also art classes offered for children! My family loves to come to Fourth Coffee on weekends for the live music and paint events! Some of the best events my kids have been to are at Fourth Coffee on a rainy Saturday. Hopefully they will bring back the Melodies & Collage Memories event, that was a great time for our whole family. \nDate: October 14, 2018\nLocation: Seattle, Washington  \nimage1.png\n\nimage2.png\n\n",
+      "title": "review-6.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTYuZG9jeA"
+    },
+    {
+      "@search.score": 1.0301847,
+      "@search.rerankerScore": 1.0493137836456299,
+      "@search.captions": [
+        {
+          "text": "Review: I love the coffee drinks here, but my favorite part is the local art they sell. There are many kinds of paintings and watercolors they showcase each week. I love checking out the new prints that they have and buying cards for friends. Also did I mention that the wi-fi is excellent. Date: September 3, 2018 Location: Seattle, Washington  .",
+          "highlights": "Review: I love the<em> coffee </em>drinks here, but my favorite part is the<em> local art </em>they<em> sell.</em> There are many kinds of paintings and watercolors they showcase each week. I love checking out the new prints that they have and buying cards for friends. Also did I mention that the wi-fi is excellent. Date: September 3, 2018 Location: Seattle, Washington  ."
+        }
+      ],
+      "content": "\n\nReview: I love the coffee drinks here, but my favorite part is the local art they sell. There are many kinds of paintings and watercolors they showcase each week. I love checking out the new prints that they have and buying cards for friends. Also did I mention that the wi-fi is excellent? \nDate: September 3, 2018\nLocation: Seattle, Washington  \nimage1.png\n\nimage2.png\n\n",
+      "title": "review-1.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTEuZG9jeA"
+    },
+    {
+      "@search.score": 0.7695066,
+      "@search.rerankerScore": 1.0415154695510864,
+      "@search.captions": [
+        {
+          "text": "Review: The great thing about this Fourth Coffee location is that there’s an event space for talks. I went to one the other day that focused on giving students a place to present their latest research. The event room is also perfect for larger groups or clubs to meet up. Just be aware that weekends it can get really crowded, which I don’t like..",
+          "highlights": "Review: The great thing about this<em> Fourth Coffee location </em>is that there’s an<em> event space for talks.</em> I went to one the other day that focused on giving students a place to present their latest research. The event room is also perfect for larger groups or clubs to meet up. Just be aware that weekends it can get really crowded, which I don’t like.."
+        }
+      ],
+      "content": "\n\nReview: The great thing about this Fourth Coffee location is that there’s an event space for talks. I went to one the other day that focused on giving students a place to present their latest research. The event room is also perfect for larger groups or clubs to meet up. Just be aware that weekends it can get really crowded, which I don’t like. \nDate: October 11, 2018\nLocation: Los Angeles, California\t\nimage1.png\n\nimage2.png\n\n",
+      "title": "review-7.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTcuZG9jeA"
+    },
+    {
+      "@search.score": 0.66512257,
+      "@search.rerankerScore": 0.9883450269699097,
+      "@search.captions": [
+        {
+          "text": "Review: I heard that Fourth Coffee had the best seasonal donuts, so I ordered a dozen for my team for an event. Everyone loved them, I’ll definitely order again. Date: October 25, 2018 Location: Seattle, Washington.",
+          "highlights": "Review: I heard that Fourth Coffee had the best seasonal<em> donuts, </em>so I ordered a dozen for my team for an event. Everyone loved them, I’ll definitely order again. Date: October 25, 2018<em> Location: Seattle, Washington.</em>"
+        }
+      ],
+      "content": "Review: I heard that Fourth Coffee had the best seasonal donuts, so I ordered a dozen for my team for an event. Everyone loved them, I’ll definitely order again! \nDate: October 25, 2018\nLocation: Seattle, Washington \n\n",
+      "title": "review-9.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTkuZG9jeA"
+    },
+    {
+      "@search.score": 1.1034914,
+      "@search.rerankerScore": 0.884131133556366,
+      "@search.captions": [
+        {
+          "text": "Review: My favorite part about going to Fourth Coffee is the atmosphere. I love the warm lights and plants. It’s a great place to go get a cup of coffee while working on your next business idea or with friends at school. It’s also right next to the University hub, which makes it so... I wish it was not so crowded. Since they started offering.",
+          "highlights": "Review: My favorite part about going to<em> Fourth Coffee </em>is the atmosphere. I love the warm lights and plants. It’s a great place to go get a cup of coffee while working on your next business idea or with friends at school. It’s also right next to the University hub, which makes it so... I wish it was not so crowded. Since they started offering."
+        }
+      ],
+      "content": "\n\n\nReview: My favorite part about going to Fourth Coffee is the atmosphere. I love the warm lights and plants. It’s a great place to go get a cup of coffee while working on your next business idea or with friends at school. It’s also right next to the University hub, which makes it so easy to access for students. It just gets so busy on the weekends! I wish it was not so crowded. Since they started offering amazing breakfast sandwiches, I wouldn’t try to go get a coffee Saturday morning.  \nDate: September 1, 2018\nLocation: Los Angeles, California \nimage1.png\n\nimage2.png\n\n",
+      "title": "review-2.docx",
+      "id": "aHR0cHM6Ly9kaW9sYWJhaXN0b3JhZ2UuYmxvYi5jb3JlLndpbmRvd3MubmV0L2NvZmZlZXJldmlld3MvcmV2aWV3LTIuZG9jeA"
+    }
+  ]
+}
